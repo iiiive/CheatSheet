@@ -1,2 +1,0 @@
-# CheatSheet
-for git

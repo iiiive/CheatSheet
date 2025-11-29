@@ -1,0 +1,25 @@
+# Set identity (only once)
+git config --global user.name "Your Name"
+git config --global user.email "your@email.com"
+
+# Clone project (first time only)
+git clone <repo-url>
+
+# Go inside project folder
+cd <folder-name>
+
+# Create a new branch
+git checkout -b <branch-name>
+
+# Always get the latest updates before working
+git pull origin main
+
+# Save your work
+git add -A
+git commit -m "<message>"
+
+# Upload your work to GitHub
+git push -u origin <branch-name>
+
+# After that, create a Pull Request on GitHub
+
